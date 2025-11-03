@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  api:
+    build: ./backend
+    ports:
+      - "5000:80"
+    volumes:
+      - ./backend/Data/seed:/app/Data/seed:ro
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
